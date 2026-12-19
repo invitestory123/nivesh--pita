@@ -82,20 +82,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "With the blessings of both grandparents, join us on 24th & 25th January 2027 at Shubharambh Garden, Jaipur.",
+          "With the blessings of both grandparents, join us on 25th January 2027 at Shubharambh Garden, Jaipur.",
       },
       { name: "author", content: "InviteStory" },
       { property: "og:title", content: "Dr. Nivesh & Dr. Tanushree · Wedding Invitation" },
       {
         property: "og:description",
-        content: "24th & 25th January 2027 · Shubharambh Garden, Jaipur.",
+        content: "25th January 2027 · Shubharambh Garden, Jaipur.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Dr. Nivesh & Dr. Tanushree · Wedding Invitation" },
       {
         name: "twitter:description",
-        content: "24th & 25th January 2027 · Shubharambh Garden, Jaipur.",
+        content: "25th January 2027 · Shubharambh Garden, Jaipur.",
       },
     ],
     links: [

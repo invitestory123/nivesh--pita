@@ -26,12 +26,12 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "With the blessings of Smt. Charan Kaur & Late Shri. Nathi Lal and Late Smt. Premwati & Late Shri. Gordhan Ram, join us on 24th & 25th January 2027 at Shubharambh Garden, Jaipur.",
+          "With the blessings of Smt. Charan Kaur & Late Shri. Nathi Lal and Late Smt. Premwati & Late Shri. Gordhan Ram, join us on 25th January 2027 at Shubharambh Garden, Jaipur.",
       },
       { property: "og:title", content: "Dr. Nivesh & Dr. Tanushree · Wedding Invitation" },
       {
         property: "og:description",
-        content: "24th & 25th January 2027 · Shubharambh Garden, Jaipur.",
+        content: "25th January 2027 · Shubharambh Garden, Jaipur.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -40,11 +40,11 @@ export const Route = createFileRoute("/")({
   component: Invite,
 });
 
-const WEDDING = new Date("2027-01-24T11:30:00+05:30").getTime();
+const WEDDING = new Date("2027-01-25T11:30:00+05:30").getTime();
 const MAPS =
   "https://maps.google.com/maps/place//data=!4m2!3m1!1s0x396dc9382f8f866b:0x942427c6ef3bd506?entry=s&sa=X&ved=2ahUKEwji9aKc-dmYAxVLkOEIHbyTC1UQ4kB6BAgEEAA&hl=en";
 const CAL =
-  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dr.+Nivesh+%26+Dr.+Tanushree+Wedding&dates=20270124T060000Z/20270125T173000Z&location=Shubharambh+Garden,+Mahal+Road,+Sitapura+Industrial+Area,+Sitapura,+Jaipur,+Rajasthan+302022&details=With+the+blessings+of+both+grandparents,+we+cordially+invite+you+to+celebrate+the+wedding+of+Dr.+Nivesh+and+Dr.+Tanushree.";
+  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dr.+Nivesh+%26+Dr.+Tanushree+Wedding&dates=20270125T060000Z/20270125T173000Z&location=Shubharambh+Garden,+Mahal+Road,+Sitapura+Industrial+Area,+Sitapura,+Jaipur,+Rajasthan+302022&details=With+the+blessings+of+both+grandparents,+we+cordially+invite+you+to+celebrate+the+wedding+of+Dr.+Nivesh+and+Dr.+Tanushree.";
 
 const YOUTUBE_VIDEO_ID = "A4ZOi997IwU";
 const YOUTUBE_START_SECONDS = 78; // 1:18 mins
@@ -91,48 +91,27 @@ declare global {
 
 /* ---------------- event & family data ---------------- */
 
-const DAY_ONE_EVENTS = [
+const WEDDING_EVENTS = [
   {
     n: "I",
-    t: "The Haldi Affair",
-    s: "11:30 AM onwards",
-    note: "A sun-drenched morning of marigold hues & blessings",
-  },
-  {
-    n: "II",
-    t: "Lunch",
-    s: "1:00 PM onwards",
-    note: "Festive afternoon feast with family & friends",
-  },
-  {
-    n: "III",
-    t: "Jashn-e-Ishq (Sangeet)",
-    s: "6:30 PM onwards",
-    note: "An evening of melody, laughter & celebration",
-  },
-] as const;
-
-const DAY_TWO_EVENTS = [
-  {
-    n: "IV",
     t: "Baraat Procession",
     s: "11:30 AM onwards",
     note: "Traditional welcome & joyful procession",
   },
   {
-    n: "V",
+    n: "II",
     t: "Varmala",
     s: "4:00 PM",
     note: "Exchange of garlands under golden light",
   },
   {
-    n: "VI",
+    n: "III",
     t: "Phere",
     s: "5:00 PM",
     note: "The sacred seven vows around the holy fire",
   },
   {
-    n: "VII",
+    n: "IV",
     t: "Reception (Dinner)",
     s: "7:30 PM onwards",
     note: "An evening banquet celebrating the newlyweds",
@@ -420,7 +399,7 @@ function ScratchHeart() {
       ctx.fillText("to reveal", W / 2, H * 0.55);
       ctx.font = `500 ${W * 0.028}px 'Cormorant Garamond', serif`;
       ctx.letterSpacing = `${W * 0.012}px`;
-      ctx.fillText("THE DATES", W / 2, H * 0.65);
+      ctx.fillText("THE DATE", W / 2, H * 0.65);
     };
     paint();
 
@@ -515,9 +494,9 @@ function ScratchHeart() {
           <div
             className={`relative -mt-[6%] transition-all duration-[1400ms] ${done ? "translate-y-0 opacity-100" : "translate-y-2 opacity-90"}`}
           >
-            <p className="smallcaps !text-[0.55rem] text-gold/80">Sun & Mon</p>
-            <p className="mt-1 font-display text-5xl font-light leading-none foil-text sm:text-6xl">
-              24–25
+            <p className="smallcaps !text-[0.55rem] text-gold/80">Monday</p>
+            <p className="mt-1 font-display text-6xl font-light leading-none foil-text sm:text-7xl">
+              25
             </p>
             <p className="mt-1 font-display text-2xl italic text-gold-soft">January</p>
             <p className="smallcaps mt-2 !text-[0.58rem] text-gold/70">MMXXVII</p>
@@ -525,12 +504,12 @@ function ScratchHeart() {
         </div>
         <canvas
           ref={canvas}
-          aria-label="Gently scratch the gold heart to reveal the wedding dates"
+          aria-label="Gently scratch the gold heart to reveal the wedding date"
           className={`absolute inset-0 h-full w-full cursor-grab touch-none transition-opacity duration-1000 active:cursor-grabbing ${done ? "pointer-events-none opacity-0" : ""}`}
         />
       </div>
       <p className="sr-only" aria-live="polite">
-        {done ? "The wedding dates are 24th and 25th January 2027." : ""}
+        {done ? "The wedding date is Monday, 25th January 2027." : ""}
       </p>
     </div>
   );
@@ -1089,7 +1068,7 @@ function Invite() {
             data-hero-meta
             className="mt-4 font-display text-2xl font-light tracking-[0.34em] text-gold-soft sm:text-3xl sm:tracking-[0.4em]"
           >
-            24 · 25 · I · 2027
+            25 · I · 2027
           </p>
           <p
             data-hero-meta
@@ -1315,31 +1294,15 @@ function Invite() {
         <div className="relative mx-auto max-w-2xl">
           <Heading kicker="The Programme" title="Wedding Events" />
 
-          {/* Day 1 */}
           <div className="mt-14">
             <div data-reveal className="mb-6">
-              <p className="smallcaps text-gold">Day One</p>
-              <p className="mt-1 font-display text-3xl font-light italic text-gold-soft">
-                Sunday, 24th January 2027
-              </p>
-            </div>
-            <div className="space-y-5">
-              {DAY_ONE_EVENTS.map((e) => (
-                <EventCard key={e.t} numeral={e.n} title={e.t} time={e.s} note={e.note} />
-              ))}
-            </div>
-          </div>
-
-          {/* Day 2 */}
-          <div className="mt-16">
-            <div data-reveal className="mb-6">
-              <p className="smallcaps text-gold">Day Two</p>
+              <p className="smallcaps text-gold">Wedding Day</p>
               <p className="mt-1 font-display text-3xl font-light italic text-gold-soft">
                 Monday, 25th January 2027
               </p>
             </div>
             <div className="space-y-5">
-              {DAY_TWO_EVENTS.map((e) => (
+              {WEDDING_EVENTS.map((e) => (
                 <EventCard key={e.t} numeral={e.n} title={e.t} time={e.s} note={e.note} />
               ))}
             </div>
