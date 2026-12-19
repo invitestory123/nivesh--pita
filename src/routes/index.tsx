@@ -1066,9 +1066,9 @@ function Invite() {
           </div>
           <p
             data-hero-meta
-            className="mt-4 font-display text-2xl font-light tracking-[0.34em] text-gold-soft sm:text-3xl sm:tracking-[0.4em]"
+            className="mt-4 font-display text-2xl font-light tracking-[0.2em] text-gold-soft sm:text-3xl sm:tracking-[0.26em]"
           >
-            25 · I · 2027
+            25th Jan 2027
           </p>
           <p
             data-hero-meta
@@ -1087,7 +1087,7 @@ function Invite() {
           className="absolute right-0 top-0 h-32 w-32 opacity-75 sm:h-48 sm:w-48"
         />
         <div className="relative mx-auto max-w-3xl">
-          <Heading kicker="With Heavenly Grace" title="From Our Grandparents" />
+          <Heading kicker="From Blessings of Our Grandparents" title="From Our Grandparents" />
           <div data-reveal className="mt-12">
             <Frame className="glass px-6 py-10 sm:px-12 sm:py-14">
               <p className="mx-auto max-w-xl font-display text-xl italic leading-relaxed text-gold-soft/90 sm:text-2xl">
